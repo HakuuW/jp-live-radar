@@ -56,8 +56,8 @@ jobs:
       - name: Lint (eslint)
         run: npm run lint
 
-      - name: Type check (tsc)
-        run: npx tsc --noEmit
+      - name: Type check (next typegen + tsc)
+        run: npx next typegen && npx tsc --noEmit
 
       - name: Build (next build)
         run: npm run build

@@ -27,7 +27,7 @@ lint:
 
 typecheck:
 	cd backend && uv run mypy app tests
-	cd frontend && npx tsc --noEmit
+	cd frontend && npx next typegen && npx tsc --noEmit
 
 test:
 	cd backend && uv run pytest -v
